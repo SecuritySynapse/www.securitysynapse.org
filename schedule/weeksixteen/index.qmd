@@ -21,7 +21,7 @@ Success](https://web.njit.edu/~rt494/security/),
 - **Monday -- Thursday**: Final examination period
 - {{< iconify fa6-solid people-line size=18px >}} **Wednesday**: Complete
 In-Person Assessment Three
-  - **Date**: Wednesday, December 9, 2026
+  - **Date**: Thursday, December 9, 2026
   - **Time**: 9:00 AM -- 12:00 noon
   - **Location**: Alden 109
   - Answer technical questions about code and concepts

@@ -110,11 +110,11 @@ listing:
   - **Time**: 9:00 AM -- 12:00 noon
   - **Location**: Alden 109
 - **Final In-Person Assessment**
-  - **Date**: Wednesday, December 9, 2026
+  - **Date**: Thursday, December 9, 2026
   - **Time**: 9:00 AM -- 12:00 noon
   - **Location**: Alden 109
   - **Task**: Answer technical questions about code and concepts
-- **Security Survey Project Deadlines**
+- **Security Survey Project Deadlines (See [Revised Deadlines](../projects/index.qmd))**
   - **Project One: Server Fuzzing**
     - **Release**: Friday, September 4, 2026
     - **Demonstration**: Friday, September 11, 2026
