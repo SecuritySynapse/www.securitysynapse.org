@@ -1,5 +1,5 @@
 ---
-title: "Crytpography Overview"
+title: "Cryptography Overview"
 subtitle: "Understanding the Need for and Uses of Cryptography"
 description: "What are the best practicies for cryptography?"
 date: "2026-09-07"
